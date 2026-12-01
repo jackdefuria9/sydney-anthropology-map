@@ -2,14 +2,21 @@
 <html>
 
 <head>
+
+<!-- Main webpage settings and external libraries -->
 <meta charset="utf-8">
 <title>Sydney Anthropology Map</title>
 
+<!-- Ensure proper display on mobile devices -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
+<!-- Mapbox styling -->
 <link href="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.css" rel="stylesheet">
 
 <style>
+/* =====================
+   PAGE STYLING
+   ===================== */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -128,11 +135,17 @@ audio {
 
 </div>
 
+<!-- Mapbox JavaScript Library -->
 <script src="https://api.mapbox.com/mapbox-gl-js/v3.15.0/mapbox-gl.js"></script>
 
 <script>
 
+/* ================================================
+   MAPBOX CONFIGURATION Access token and map setup
+   =============================================== */
+    
 mapboxgl.accessToken = 'pk.eyJ1IjoiamFja2RlZnVyaWE5IiwiYSI6ImNtd2hmaDhyNTAwZWwyeW9odGl6Z2pvcTEifQ.AaJfcjadd8p1qsv6SDsThA';
+
 
 const map = new mapboxgl.Map({
     container: 'map',
@@ -179,6 +192,11 @@ map.addLayer({
         
 });
 
+/* ===============================================================
+   LOCALITY CLICK EVENT
+   Display locality information when a map point is selected
+   =============================================================== */
+    
     map.on('click', 'test-localities', (e) => {
 
     const p = e.features[0].properties;
@@ -219,7 +237,13 @@ type="audio/mpeg">
 `;
 
 });
-map.on('click', 'landmarks', (e) => {
+
+    /* ===============================================================
+   Landmark CLICK EVENT
+   Display landmark information when a map point is selected
+   =============================================================== */
+    
+    map.on('click', 'landmarks', (e) => {
 
     const p = e.features[0].properties;
 
