@@ -146,14 +146,14 @@ map.addControl(new mapboxgl.NavigationControl());
     map.on('load', () => {
     map.addSource('test-localities', {
     type: 'vector',
-    url: 'mapbox://jackdefuria9.w9uzgf3xyu0k'
+    url: 'mapbox://jackdefuria9.7vh4ktsj8pmm'
 });
         
 map.addLayer({
     id: 'test-localities',
     type: 'fill',
     source: 'test-localities',
-    'source-layer': 'x07wqcid6d7jjsrs5wbm',
+    'source-layer': 'gqmh45qj5asidqd2nz1z',
     paint: {
         'fill-opacity': 0
     }
@@ -161,14 +161,14 @@ map.addLayer({
 
     map.addSource('landmarks', {
         type: 'vector',
-        url: 'mapbox://jackdefuria9.yflrvmo0gzpb'
+        url: 'mapbox://jackdefuria9.rbchao9bs4i2'
     });
 
     map.addLayer({
         id: 'landmarks',
         type: 'circle',
         source: 'landmarks',
-        'source-layer': 'xrgfm9esnjk0o7npst8k',
+        'source-layer': 'pxcx8aawckkfy0gnyyxp',
         paint: {
             'circle-radius': 8,
             'circle-color': '#ff6a00',
